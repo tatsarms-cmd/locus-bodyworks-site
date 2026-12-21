@@ -4,19 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ title or "Locus Bodyworks" }}</title>
-  <meta name="description" content="{{ description or "Massage therapy, sports massage, and yoga therapy with Tatiana Armstrong in Durango, Colorado." }}">
+  {% set metaDescription = description or excerpt or "Massage therapy, sports massage, and yoga therapy with Tatiana Armstrong in Durango, Colorado." %}
+  <meta name="description" content="{{ metaDescription }}">
+  {% if noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="https://locusbodyworks.com{{ page.url }}">{% endif %}
+  <meta property="og:site_name" content="Locus Bodyworks">
+  <meta property="og:type" content="{{ "article" if "/notes/" in page.url and page.url != "/notes/" else "website" }}">
+  <meta property="og:title" content="{{ title or "Locus Bodyworks" }}">
+  <meta property="og:description" content="{{ metaDescription }}">
+  <meta property="og:url" content="https://locusbodyworks.com{{ page.url }}">
+  <meta property="og:image" content="https://locusbodyworks.com/images/social-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="192x192" href="/images/favicon-192.png">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,200;12..96,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
+  {% if page.url == '/' %}{% include "business-schema.njk" %}{% endif %}
 </head>
 <body class="{{ 'dark-header' if page.url == '/contact/' }}">
 
   <header class="site-header">
     <div class="site-header-inner">
       <a class="brand fade-in" href="/">
-        <img class="brand-logo brand-logo-dark" src="/images/locus-bodyworks-logo.png" alt="Locus Bodyworks">
-        <img class="brand-logo brand-logo-light" src="/images/locus-logo-white.png" alt="Locus Bodyworks">
+        <img class="brand-logo brand-logo-dark" src="/images/locus-bodyworks-logo.webp" alt="Locus Bodyworks">
+        <img class="brand-logo brand-logo-light" src="/images/locus-logo-white.webp" alt="Locus Bodyworks">
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -30,9 +43,7 @@
     </div>
     {% if page.url == '/contact/' %}
     <div class="contact-hero-copy">
-      <h1 class="rise-in">Schedule a massage</h1>
-      <h1 class="rise-in" style="animation-delay:.18s">Book a class</h1>
-      <h1 class="rise-in" style="animation-delay:.31s">Join a workshop</h1>
+      <h1 class="rise-in">Book a massage or yoga therapy session</h1>
     </div>
     {% endif %}
   </header>
@@ -44,7 +55,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-logo-col">
-        <img class="footer-logo-large" src="/images/locus-logo-white.png" alt="Locus Bodyworks">
+        <img class="footer-logo-large" loading="lazy" src="/images/locus-logo-white.webp" alt="Locus Bodyworks">
       </div>
 
       <div class="footer-links">
@@ -54,7 +65,7 @@
         </div>
         <div>
           <p class="footer-address">1129 Main Ave, Ste. 203</p>
-          <p class="footer-hours">Hours<br>Monday – Friday<br>10am – 6pm</p>
+          <p class="footer-hours">Hours<br>Monday – Thursday, 10am – 7pm<br>Friday, 10am – 5pm</p>
         </div>
       </div>
     </div>

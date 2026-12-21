@@ -3,7 +3,7 @@ layout: post.njk
 title: "Diving into Yoga: A book list"
 date: 2024-06-12
 excerpt: A few personal favorites for wherever your wandering yoga journey is taking you.
-image: /images/blog-yoga-book-list.jpeg
+image: /images/blog-yoga-book-list.webp
 permalink: /notes/diving-into-yoga-a-book-list/
 ---
 Yoga can vary from trendy exercise based classes with weights, to long-hold restorative classes with meditation, to everything in between. Maybe the teacher mentions something about a chakra, maybe they threw in a few Sanskrit words, or maybe you were thrown straight into the deep end, staring into the depth of the Sutras, or the yamas and niyamas.
