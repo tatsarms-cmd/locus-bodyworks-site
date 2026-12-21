@@ -205,7 +205,18 @@ body.dark-header .site-nav a { color: #fff; }
   gap: 3rem;
   align-items: center;
 }
-.hero h1 { font-size: 2.6rem; margin-bottom: 1.25rem; }
+.hero .hero-tagline {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 2.6rem;
+  line-height: 1.15;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 1.25rem;
+}
+.hero h1.tags { font-weight: 400; line-height: 1.6; margin: 1rem 0 0; }
+.hero h1.tags + .tags { margin-top: 0; }
+.page-tagline { font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; letter-spacing: 1.2px; text-transform: uppercase; }
 .hero-sub {
   margin: 0 0 1.75rem;
   font-family: var(--font-display);

@@ -1,10 +1,11 @@
 ---
 layout: post.njk
+sitemapExclude: true # remove this line once the poem text is added
 title: What Grief Is Like ~ A Poem
 date: 2019-05-28
 category: Poems
 excerpt: A poem by Jennifer Williamson on the shape and weight of grief.
-image: /images/blog-grief-poem.jpg
+image: /images/blog-grief-poem.webp
 permalink: /notes/grief-poem/
 ---
 <!--

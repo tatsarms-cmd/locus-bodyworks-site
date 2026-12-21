@@ -1,10 +1,11 @@
 ---
 layout: post.njk
+sitemapExclude: true # remove this line once the poem text is added
 title: The Guest House ~ A Poem
 date: 2021-11-18
 category: Poems
 excerpt: A poem by Rumi, shared as a reflection on welcoming every emotion that visits us.
-image: /images/blog-guest-house.jpg
+image: /images/blog-guest-house.webp
 permalink: /notes/the-guest-house-a-poem/
 ---
 <!--

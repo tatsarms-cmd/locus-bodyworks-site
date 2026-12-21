@@ -3,7 +3,7 @@ layout: post.njk
 title: "Healing Through Consistent Yoga Practice: My Journey dancing with grief"
 date: 2024-01-18
 excerpt: In the midst of life's challenges, the return to wholeness is often found in the simple act of breathing and mindful movement.
-image: /images/blog-healing-consistent-yoga.jpeg
+image: /images/blog-healing-consistent-yoga.webp
 permalink: /notes/healing-through-consistent-yoga-practice/
 ---
 In the midst of life's challenges, the return to wholeness is often found in the simple act of breathing and mindful movement.
